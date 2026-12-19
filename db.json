@@ -1,0 +1,84 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "name": "Human Computer Interaction",
+      "code": "CS402",
+      "instructor": "Dr. Hatem elsayed",
+      "description": "Usability, design thinking and interface evaluation."
+    },
+    {
+      "id": 2,
+      "name": "Web Development with React",
+      "code": "CS350",
+      "instructor": "Dr. Omar Salah",
+      "description": "Component-based UIs, hooks, routing and API integration."
+    },
+    {
+      "id": 3,
+      "name": "Database Systems",
+      "code": "CS320",
+      "instructor": "Dr. Laila Adel",
+      "description": "Relational modelling, SQL and normalization."
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Finish React course project",
+      "description": "Dashboard, courses, tasks and profile pages.",
+      "courseId": 2,
+      "dueDate": "2026-12-28",
+      "priority": "High",
+      "status": "In Progress",
+      "updatedAt": "2026-12-16T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "HCI usability report",
+      "description": "Write the heuristic evaluation report.",
+      "courseId": 1,
+      "dueDate": "2026-12-22",
+      "priority": "High",
+      "status": "To Do",
+      "updatedAt": "2026-12-14T09:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "SQL assignment 4",
+      "description": "Joins and subqueries exercises.",
+      "courseId": 3,
+      "dueDate": "2026-12-20",
+      "priority": "Medium",
+      "status": "To Do",
+      "updatedAt": "2026-12-12T08:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "ER diagram for library system",
+      "description": "Draw entities and relationships.",
+      "courseId": 3,
+      "dueDate": "2027-01-03",
+      "priority": "Medium",
+      "status": "In Progress",
+      "updatedAt": "2026-12-13T11:00:00.000Z"
+    },
+    {
+      "title": "تىن",
+      "description": "اتلاارات",
+      "courseId": 1,
+      "dueDate": "2026-12-23",
+      "priority": "Medium",
+      "status": "To Do",
+      "updatedAt": "2026-12-19T19:57:51.685Z",
+      "id": 6
+    }
+  ],
+  "profile": {
+    "name": "Youssefvvvvvv",
+    "email": "youssef@university.edu",
+    "university": "menofia University",
+    "major": "Computer Science",
+    "theme": "light"
+  }
+}
